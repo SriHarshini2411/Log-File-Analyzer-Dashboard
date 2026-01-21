@@ -1,0 +1,33 @@
+2026-01-21 11:13:24,168 - INFO - Started parsing log file
+2026-01-21 11:13:24,168 - ERROR - server.log file not found
+2026-01-21 11:14:39,708 - INFO - Started parsing log file
+2026-01-21 11:14:39,710 - INFO - Total lines processed: 5
+2026-01-21 11:14:39,710 - INFO - Invalid lines skipped: 1
+2026-01-21 11:14:56,273 - INFO - Log file analysis completed successfully
+2026-01-21 11:17:48,207 - INFO - Started parsing log file
+2026-01-21 11:17:48,208 - INFO - Total lines processed: 5
+2026-01-21 11:17:48,208 - INFO - Invalid lines skipped: 1
+2026-01-21 11:18:09,655 - INFO - Log file analysis completed successfully
+2026-01-21 12:13:48,112 - INFO - Log analysis started
+2026-01-21 12:13:48,114 - INFO - Log analysis completed
+2026-01-21 12:13:48,839 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 12:13:48,840 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 12:13:48,930 - INFO - HTML dashboard report generated
+2026-01-21 12:19:42,800 - INFO - Log analysis started
+2026-01-21 12:19:42,802 - INFO - Log analysis completed
+2026-01-21 12:19:43,036 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 12:19:43,036 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 12:19:43,120 - INFO - HTML dashboard report generated
+2026-01-21 12:22:56,950 - INFO - Log analysis started
+2026-01-21 12:22:57,023 - INFO - Log analysis completed
+2026-01-21 12:22:57,164 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 12:22:57,164 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 12:22:57,253 - INFO - HTML dashboard report generated
+2026-01-21 12:32:28,964 - INFO - Log analysis started
+2026-01-21 12:32:29,053 - INFO - Log analysis completed
+2026-01-21 12:32:29,356 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 12:32:29,358 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-01-21 12:32:29,478 - INFO - HTML dashboard report generated
+2026-01-21 12:37:33,443 | INFO | Started parsing log file
+2026-01-21 12:37:33,559 | INFO | Log parsing completed
+2026-01-21 12:37:34,164 | INFO | Dashboard report generated
